@@ -13,5 +13,5 @@ class Task {
 
 int main()
 {
-  // Code to be made
+  // Code to be made.
 }
